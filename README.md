@@ -8,7 +8,7 @@
 
 # Pragya Shree
 
-**AI & Data Engineering Student** · IIIT Kota
+**AI & Data Engineering Student** · IIIT Kota 
 
 ### About me
 
